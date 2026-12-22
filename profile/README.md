@@ -12,39 +12,19 @@
 
 </div>
 
----
+## 七层架构
 
-## 一批算力，两种负载
+从客户的隔离要求、响应时限和训练目标出发，统一调度算力。各层分别优化引擎、算子和运行环境，再按全局收益和风险决定是否采用改动。
 
-白天，在线问答要及时响应。夜里，训练任务要按时交付。如果两者同时进入高峰，怎样分配资源？
+[![七层目标架构与两级 RSI 反馈回路](https://raw.githubusercontent.com/ascend-ai-ops/ascend-ai-ops/codex/platform/docs/overview.png)](https://raw.githubusercontent.com/ascend-ai-ops/ascend-ai-ops/codex/platform/docs/overview.png)
 
-我们先把客户的租户隔离、响应时限和最低训练进度写成约束，再比较调度、推理引擎和算子方案。每次改动都要说明同样的预算能完成多少合格任务，以及效果变差时怎样安全退回。
+## 视频讲解
 
-| 从这里开始 | 可以查看 |
-| --- | --- |
-| [集群运管](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/observability/README.md) | Ray 如何核对资源租约，监控断开时如何暂停新任务 |
-| [引擎与算子](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/upstreams.md) | SGLang、vLLM 和昇腾算子的改动会影响哪些工作负载 |
-| [策略演进](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/rsi-loop.pdf) | 如何分别评估局部优化、全局收益和提出方案的方法 |
-| [运营商场景](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/operator-scope.md) | 从企业模型接口到算力租赁，客户授权如何限定调度范围 |
+| [![全域算力管理](https://raw.githubusercontent.com/ascend-ai-ops/ascend-ai-ops/codex/films/01-Global-Ops.jpg)](https://ascend-ai-ops.github.io/ascend-ai-ops/#architecture) | [![天翼云的一天](https://raw.githubusercontent.com/ascend-ai-ops/ascend-ai-ops/codex/films/02-CTYun-Day.jpg)](https://ascend-ai-ops.github.io/ascend-ai-ops/#operator) |
+| :--- | :--- |
+| [▶ 架构与运行机制](https://ascend-ai-ops.github.io/ascend-ai-ops/#architecture) · 03:25 | [▶ 天翼云的一天](https://ascend-ai-ops.github.io/ascend-ai-ops/#operator) · 02:33 |
+| 推理与训练争用算力时，如何分配资源、评估收益和切换人工审批？ | 内部装维、企业模型服务和算力租赁，如何分别调度与隔离？ |
 
-## 项目仓库
+两支视频展示目标设计。天翼云场景基于公开资料推演，尚未在客户现场验证。[查看验证进度](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/VALIDATION.md)
 
-[总控仓](https://github.com/ascend-ai-ops/ascend-ai-ops) 记录跨仓依赖、验证基线与版本选择。
-
-| 方向 | 代码与实验 |
-| --- | --- |
-| 集群调度与沙箱 | [ray-ascend](https://github.com/ascend-ai-ops/ray-ascend) · [RSI-Infra](https://github.com/ascend-ai-ops/RSI-Infra) |
-| 推理引擎与图下发 | [vllm-ascend](https://github.com/ascend-ai-ops/vllm-ascend) · [vllm-ascend-dispatch-ab](https://github.com/ascend-ai-ops/vllm-ascend-dispatch-ab) |
-| 策略训练与评测 | [RSI-Harness](https://github.com/ascend-ai-ops/RSI-Harness) · [inference-rsi](https://github.com/ascend-ai-ops/inference-rsi)（实验暂停） |
-
-## 一个已验证的例子
-
-在单机双容器的 CPU 实验中，头节点跨容器读取了 13 次指标。11 次与工作节点记录一致，2 次因主动关闭端口而被拒绝。采集恢复后，连续两次核对通过才允许开启下一个任务窗口。
-
-[查看实验摘要](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/examples/peer-candidate.json) · [查看总控回归](https://github.com/ascend-ai-ops/ascend-ai-ops/actions/workflows/contract.yml)
-
-当前验证使用合成任务。昇腾实机性能与客户现场运行效果仍待验证。
-
----
-
-[团队仓库](https://github.com/ascend-ai-ops/ascend-ai-ops#团队仓) · [公共上游](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/upstreams.md) · [参与讨论](https://github.com/ascend-ai-ops/ascend-ai-ops/issues)
+[项目仓库目录](https://github.com/ascend-ai-ops/ascend-ai-ops#全部仓库)　·　[执行路径与反馈机制](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/architecture.pdf)　·　[参与讨论](https://github.com/ascend-ai-ops/ascend-ai-ops/issues)
