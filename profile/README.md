@@ -6,9 +6,9 @@
 
 **让在线推理和模型训练用好同一批算力。**
 
-面向异构集群的运维与训推优化框架，优先适配昇腾。
+面向异构集群的安全运营、模型部署与训推优化框架，优先适配昇腾。
 
-[系统架构](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/global-ops.md)　·　[项目总入口](https://github.com/ascend-ai-ops/ascend-ai-ops)　·　[验证记录](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/VALIDATION.md)　·　[项目路线](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/AI-Ops.md)
+[系统架构](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/global-ops.md)　·　[推理部署 · Ascend Serving](https://github.com/ascend-ai-ops/ascend-serving)　·　[项目总入口](https://github.com/ascend-ai-ops/ascend-ai-ops)　·　[验证记录](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/VALIDATION.md)　·　[项目路线](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/AI-Ops.md)
 
 </div>
 
