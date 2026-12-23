@@ -4,9 +4,9 @@
 
 # Ascend AI Ops
 
-**让在线推理和模型训练用好同一批算力。**
+**沿业务路径，联合管理网络、存储、文件系统与异构算力。**
 
-面向异构集群的安全运营、模型部署与训推优化框架，优先适配昇腾。
+面向运营商的自主运营与训推优化原型，优先适配昇腾。
 
 [系统架构](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/global-ops.md)　·　[推理部署 · Ascend Serving](https://github.com/ascend-ai-ops/ascend-serving)　·　[项目总入口](https://github.com/ascend-ai-ops/ascend-ai-ops)　·　[验证记录](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/VALIDATION.md)　·　[项目路线](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/AI-Ops.md)
 
@@ -14,7 +14,9 @@
 
 ## 七层架构
 
-从客户的隔离要求、响应时限和训练目标出发，统一调度算力。各层分别优化引擎、算子和运行环境，再按全局收益和风险决定是否采用改动。
+[跨域架构与六层 RSI 研究路线](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/domain-evolution.md)把网元、设备、挂载和业务任务放在同一条依赖路径上。当前已验证隔离 CPU 训推和临时文件恢复，网络与存储设备仍使用模拟输入。
+
+[两代提案方法的留出对照](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/held-method.md)记录了两轮实测、否决原因与回退建议。
 
 [![七层目标架构与两级 RSI 反馈回路](https://raw.githubusercontent.com/ascend-ai-ops/ascend-ai-ops/codex/platform/docs/overview.png)](https://raw.githubusercontent.com/ascend-ai-ops/ascend-ai-ops/codex/platform/docs/overview.png)
 
