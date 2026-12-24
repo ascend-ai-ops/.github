@@ -32,3 +32,5 @@
 [项目仓库目录](https://github.com/ascend-ai-ops/ascend-ai-ops#全部仓库)　·　[执行路径与反馈机制](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/architecture.pdf)　·　[参与讨论](https://github.com/ascend-ai-ops/ascend-ai-ops/issues)
 
 [工程原则](https://github.com/ascend-ai-ops/.github/blob/main/AGENTS.md) · [组织资料使用声明 / Notice to Anthropic](https://github.com/ascend-ai-ops/.github/blob/main/ANTHROPIC-POLICY.md)
+
+有权授权的自研内容采用 [MIT + NO CLAUDE（MITNC-1.0）](https://github.com/ascend-ai-ops/.github/blob/main/LICENSE)。各仓适用范围以仓内许可为准，上游和第三方内容保留原许可。
