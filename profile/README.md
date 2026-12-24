@@ -30,3 +30,5 @@
 两支视频展示目标设计。天翼云场景基于公开资料推演，尚未在客户现场验证。[查看验证进度](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/VALIDATION.md)
 
 [项目仓库目录](https://github.com/ascend-ai-ops/ascend-ai-ops#全部仓库)　·　[执行路径与反馈机制](https://github.com/ascend-ai-ops/ascend-ai-ops/blob/codex/platform/docs/architecture.pdf)　·　[参与讨论](https://github.com/ascend-ai-ops/ascend-ai-ops/issues)
+
+[工程原则](https://github.com/ascend-ai-ops/.github/blob/main/AGENTS.md) · [组织资料使用声明 / Notice to Anthropic](https://github.com/ascend-ai-ops/.github/blob/main/ANTHROPIC-POLICY.md)
